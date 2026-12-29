@@ -1,0 +1,14 @@
+{
+  "name": "커플 가계부",
+  "short_name": "커플 가계부",
+  "lang": "ko",
+  "start_url": "/couple-web/",
+  "scope": "/couple-web/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFB8C8",
+  "icons": [
+    { "src": "/couple-web/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/couple-web/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
